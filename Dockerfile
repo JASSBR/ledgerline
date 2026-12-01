@@ -5,7 +5,7 @@
 
 # The SDK runs on the build machine's own architecture and only the output targets the image's: under amd64
 # emulation on Apple Silicon, restore took 10 minutes and the codegen step had not finished after an hour.
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG PROJECT
 ARG TARGETARCH
 WORKDIR /src
